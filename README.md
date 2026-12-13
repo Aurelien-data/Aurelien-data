@@ -4,7 +4,7 @@
 
 ### Data, automatisation & agents IA pour PME
 
-*« Je lis les données comme un analyst, je les interprète comme un homme de terrain. »*
+*« Je lis les données comme un analyste, je les interprète comme un homme de terrain. »*
 
 ![Power BI](https://img.shields.io/badge/Power%20BI-yellow?style=flat&logo=microsoft-power-bi&logoColor=black)
 ![DAX](https://img.shields.io/badge/DAX-0078D4?style=flat&logo=microsoft&logoColor=white)
