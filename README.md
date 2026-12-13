@@ -39,7 +39,7 @@ Consultant data freelance à Bordeaux, fondateur d'**APBI**. J'aide les PME/ETI 
 
 ## Réalisations
 
-### Projet client — Ervent Aquitaine (PME industrielle, +50 salariés)
+### Projet client | Ervent Aquitaine (PME industrielle, +50 salariés)
 Mission BI de 6 mois : structuration de l'environnement data et **3 rapports Power BI** déployés (Sage 100 + Batigest via ODBC).
 
 | Rapport | Ce qu'il apporte |
@@ -55,7 +55,7 @@ Mission BI de 6 mois : structuration de l'environnement data et **3 rapports Pow
 
 ### Agents IA
 
-**♟️ Chesscom Analytics — Power BI + agent IA conversationnel** · ✅ *Opérationnel (démo sur demande)*
+**♟️ Chesscom Analytics | Power BI + agent IA conversationnel** · ✅ *Opérationnel (démo sur demande)*
 Pipeline complet : ingestion API Chess.com + parsing PGN + enrichissement ECO (ouvertures) → transformation Python → validation CI/CD → rapport Power BI. Un agent Streamlit répond en français avec des chiffres (win rate, progression ELO, performance par cadence et couleur, ouvertures les plus performantes). Le duo « rapport + agent » est transposable aux données d'une entreprise.
 `Python` `Streamlit` `Power BI` `GitHub Actions` · [Documentation](https://best-secure-14c.notion.site/OVERVIEW-30d2fd024ec38062a2ecd1b92c79eaa5?source=copy_link)
 
@@ -69,17 +69,17 @@ Mon propre agent de prospection, utilisé pour développer APBI. [Voir le foncti
 
 ### Démos sectorielles
 
-**🚚 Pilotage Qualité de Service — Transport & Logistique (RQO)** · ✅ *Opérationnel, démo sur demande*
+**🚚 Pilotage Qualité de Service | Transport & Logistique (RQO)** · ✅ *Opérationnel, démo sur demande*
 Rapport COPIL sur dataset fictif (32 000 expéditions, 15 mois) : modèle en étoile (12 dimensions + 1 table de faits), 4 pages (OTD, taux de scan, colis en erreur, traçabilité réseau, causes racines), 40+ mesures DAX, documentation client et technique. [Documentation](https://best-secure-14c.notion.site/Doc-Client-Reporting-Power-BI-Pilotage-Qualit-de-Service-3272fd024ec380248d14de6bf7ed1cb6?source=copy_link)
 
 ![RQO Transport](https://raw.githubusercontent.com/Aurelien-data/Aurelien-data/main/RQO_transport.png)
 
-**🌱 ESG / CSRD Analytics — Scoring & reporting**
+**🌱 ESG / CSRD Analytics | Scoring & reporting**
 Pipeline Dataiku : nettoyage des données ESG, scoring E/S/G normalisé /100, segmentation K-Means, modèle prédictif (régression logistique), dashboard Power BI (radar E/S/G, cartes de risques, double matérialité). [Documentation](https://best-secure-14c.notion.site/Documentation-Client-2b72fd024ec3804884bdcce3c8edf04e?source=copy_link)
 
 ![ESG](https://raw.githubusercontent.com/Aurelien-data/Aurelien-data/main/ESG_Double_materialite.png)
 
-**🍷 Analyse du marché du vin aux USA — conseil en pricing**
+**🍷 Analyse du marché du vin aux USA | conseil en pricing**
 Étude pour le Domaine des Croix : EDA sur 130 000 références (44 pays, 680 cépages), NLP sur les descriptifs, approche en entonnoir jusqu'à la concurrence Burgundy US, dashboard Power BI 7 pages et recommandation de prix pour un client non technique.
 
 ![VIN](https://raw.githubusercontent.com/Aurelien-data/Aurelien-data/main/Analyse_marche_vin_usa.png)
@@ -106,10 +106,10 @@ Pipeline Dataiku : nettoyage des données ESG, scoring E/S/G normalisé /100, se
 
 ## Formation & certifications
 
-- **Titre Data Analyst** — RNCP Niveau 6 (Bac+3/4), Wild Code School, Bordeaux · 2024-2025
-- **Dataiku DSS** — Core Designer
-- **CNIL / RGPD** — certification
-- **Microsoft Fabric** — auto-formation active (15 modules Microsoft Learn validés)
+- **Titre Data Analyst** | RNCP Niveau 6 (Bac+3/4), Wild Code School, Bordeaux · 2024-2025
+- **Dataiku DSS** | Core Designer
+- **CNIL / RGPD** | certification
+- **Microsoft Fabric** | auto-formation active (20 modules Microsoft Learn validés)
 
 ## Ressources
 
