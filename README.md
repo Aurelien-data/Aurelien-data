@@ -24,7 +24,7 @@
 
 Consultant data freelance à Bordeaux, fondateur d'**APBI**. J'aide les PME/ETI à **fiabiliser leurs données, automatiser leurs reportings et mettre l'IA au travail** : tableaux de bord Power BI, flux automatisés, agents IA qui répondent en langage naturel sur vos chiffres.
 
-**Ce qui me différencie :** 20 ans de terrain commercial avant la data (10 ans en retail, 10 ans en lunetterie dont EssilorLuxottica). Avant d'ouvrir Power BI ou de coder un agent, je comprends pourquoi un KPI compte, comment un DAF lit un SIG et ce qu'un responsable commercial veut voir chaque matin.
+**Ce qui me différencie :** 20 ans de terrain commercial avant la data (10 ans en retail, 10 ans en lunetterie chez EssilorLuxottica). Avant d'ouvrir Power BI ou de coder un agent, je comprends pourquoi un KPI compte, comment un DAF lit un SIG et ce qu'un responsable commercial veut voir chaque matin.
 
 ## Ce que je construis
 
