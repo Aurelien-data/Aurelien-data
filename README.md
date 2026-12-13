@@ -1,6 +1,6 @@
 <div align="center">
 
-# Aurélien Prat — APBI
+# Aurélien Prat | APBI
 
 ### Data, automatisation & agents IA pour PME
 
@@ -26,7 +26,7 @@ Consultant data freelance à Bordeaux, fondateur d'**APBI**. J'aide les PME/ETI 
 
 **Ce qui me différencie :** 20 ans de terrain commercial avant la data (10 ans en retail, 10 ans en lunetterie dont EssilorLuxottica). Avant d'ouvrir Power BI ou de coder un agent, je comprends pourquoi un KPI compte, comment un DAF lit un SIG et ce qu'un responsable commercial veut voir chaque matin.
 
-## 🎯 Ce que je construis
+## Ce que je construis
 
 | | Offre | Concrètement |
 |---|---|---|
@@ -37,7 +37,7 @@ Consultant data freelance à Bordeaux, fondateur d'**APBI**. J'aide les PME/ETI 
 
 > Une IA n'est fiable que si les données le sont : tout commence par le socle.
 
-## 🏭 Réalisations
+## Réalisations
 
 ### Projet client — Ervent Aquitaine (PME industrielle, +50 salariés)
 Mission BI de 6 mois : structuration de l'environnement data et **3 rapports Power BI** déployés (Sage 100 + Batigest via ODBC).
@@ -53,7 +53,7 @@ Mission BI de 6 mois : structuration de l'environnement data et **3 rapports Pow
 ![Dashboard CA](https://raw.githubusercontent.com/Aurelien-data/Aurelien-data/main/Screen_CA_1-edited.png)
 ![Dashboard CE et SIG](https://raw.githubusercontent.com/Aurelien-data/Aurelien-data/main/Screen_CE_SIG_2-edited.png)
 
-### 🤖 Agents IA
+### Agents IA
 
 **♟️ Chesscom Analytics — Power BI + agent IA conversationnel** · ✅ *Opérationnel (démo sur demande)*
 Pipeline complet : ingestion API Chess.com + parsing PGN + enrichissement ECO (ouvertures) → transformation Python → validation CI/CD → rapport Power BI. Un agent Streamlit répond en français avec des chiffres (win rate, progression ELO, performance par cadence et couleur, ouvertures les plus performantes). Le duo « rapport + agent » est transposable aux données d'une entreprise.
@@ -67,7 +67,7 @@ Collecte les offres, les note selon mon profil, les envoie dans Notion pour vali
 **📣 Agent de prospection APBI** · ✅ *Opérationnel*
 Mon propre agent de prospection, utilisé pour développer APBI. [Voir le fonctionnement](https://best-secure-14c.notion.site/README-NON-TECHNIQUE-98f2fd024ec382d6a8be0132683508e8?source=copy_link)
 
-### 📊 Démos sectorielles
+### Démos sectorielles
 
 **🚚 Pilotage Qualité de Service — Transport & Logistique (RQO)** · ✅ *Opérationnel, démo sur demande*
 Rapport COPIL sur dataset fictif (32 000 expéditions, 15 mois) : modèle en étoile (12 dimensions + 1 table de faits), 4 pages (OTD, taux de scan, colis en erreur, traçabilité réseau, causes racines), 40+ mesures DAX, documentation client et technique. [Documentation](https://best-secure-14c.notion.site/Doc-Client-Reporting-Power-BI-Pilotage-Qualit-de-Service-3272fd024ec380248d14de6bf7ed1cb6?source=copy_link)
@@ -85,14 +85,14 @@ Pipeline Dataiku : nettoyage des données ESG, scoring E/S/G normalisé /100, se
 ![VIN](https://raw.githubusercontent.com/Aurelien-data/Aurelien-data/main/Analyse_marche_vin_usa.png)
 
 
-### 🛠 En cours
+### En cours
 
 | Projet | Statut | Objectif |
 |---|---|---|
 | **Jarvis** | 🟡 En validation | Assistant IA sur mesure, cadré avec un premier prospect, pour en faire une offre reproductible |
 | **Revenue Mind** | 🛠 En cours | Transformer les appels commerciaux en indicateurs de performance de vente (agences de closing, infopreneurs) |
 
-## 🛠 Stack technique
+## Stack technique
 
 | Domaine | Outils | Niveau |
 |---|---|---|
@@ -104,19 +104,19 @@ Pipeline Dataiku : nettoyage des données ESG, scoring E/S/G normalisé /100, se
 | **Cloud** | Microsoft Fabric, Azure | En progression |
 | | Architecture Medallion (Bronze/Silver/Gold) | Théorique, en cours de mise en pratique |
 
-## 🏅 Formation & certifications
+## Formation & certifications
 
 - **Titre Data Analyst** — RNCP Niveau 6 (Bac+3/4), Wild Code School, Bordeaux · 2024-2025
 - **Dataiku DSS** — Core Designer
 - **CNIL / RGPD** — certification
 - **Microsoft Fabric** — auto-formation active (15 modules Microsoft Learn validés)
 
-## 📚 Ressources
+## Ressources
 
 - 📘 [Cheat Sheet PySpark](https://best-secure-14c.notion.site/PySpark-R-f-rence-Compl-te-des-Fonctions-Syntaxes-3102fd024ec38060be61d04eb54ee7e3?source=copy_link)
 - 📗 [Règles d'or Power BI · Power Query · Modélisation](https://best-secure-14c.notion.site/R-gles-d-or-Power-BI-Power-Query-Mod-lisation-a4288d85fa8045e796e5df3291614a53?source=copy_link)
 
-## 📬 Parlons-en
+## Parlons-en
 
 **30 minutes pour identifier ce qui peut être automatisé ou mieux piloté chez vous.**
 
