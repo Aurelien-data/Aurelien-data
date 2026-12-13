@@ -1,241 +1,124 @@
-# 👋 Bonjour, je suis Aurélien Prat
-## Business & Data Analyst — je traduis vos données en décisions.
+<div align="center">
 
-> *"Je lis les données comme un analyst, je les interprète comme un homme de terrain."*
+# Aurélien Prat — APBI
 
-10 ans en développement commercial et trade marketing chez EssilorLuxottica. Aujourd'hui Business & Data Analyst, je conçois des outils de pilotage pensés pour les directions commerciales et financières des PME/ETI.
+### Data, automatisation & agents IA pour PME
 
-**Spécialisation :** Power BI · DAX · Power Query · SQL Server · Python · Dataiku DSS · Microsoft Fabric
-
-![Power BI](https://img.shields.io/badge/Power%20BI-yellow?style=flat&logo=microsoft-power-bi&logoColor=black)
-![Python](https://img.shields.io/badge/Python-green?style=flat&logo=python&logoColor=white)
-![SQL Server](https://custom-icon-badges.demolab.com/badge/SQL%20Server-CC2927?logo=mssqlserver-white&logoColor=white)
-![Dataiku](https://img.shields.io/badge/Dataiku-DSS-orange?style=flat&logo=dataiku&logoColor=white)
-![Microsoft Fabric](https://img.shields.io/badge/Microsoft%20Fabric-6B3FA0?style=flat&logo=microsoft&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-217346?style=flat&logo=microsoft-excel&logoColor=white)
-
-🌐 Site web : [aurelien-data.github.io](https://aurelien-data.github.io)
-
-🔗 LinkedIn : [linkedin.com/in/aurelien-prat](https://www.linkedin.com/in/aurelien-prat)
-
-✉️ Email : [apbi.consultant@gmail.com](mailto:apbi.consultant@gmail.com)
-
----
-
-## 🙋‍♂️ À propos de moi
-
-Business & Data Analyst, j'accompagne les PME/ETI dans la **structuration de leur écosystème data** — du cadrage métier à la mise en production de rapports Power BI opérationnels.
-
-Ce qui me différencie : avant d'ouvrir Power BI, je comprends pourquoi un KPI compte, comment un DAF lit un SIG, et ce qu'un responsable commercial veut voir au quotidien. Mon background terrain nourrit directement ma conception des modèles décisionnels.
-
-**Mon approche en 3 étapes :**
-- 🧠 **Comprendre le métier** — cadrage, formalisation des besoins, audit de l'existant
-- ⚙️ **Structurer la donnée** — modélisation en étoile, ETL multi-sources, automatisation
-- 📊 **Livrer la décision** — rapports Power BI calibrés sur les vrais utilisateurs, formation & transfert
-
-**Soft skills :** Autonome · Autodidacte · Rigoureux · Curieux · Sens du détail · Orienté résultat
-
----
-
-## 🔄 Double compétence : Business & Data
-
-**10 ans chez EssilorLuxottica** — groupe international, leader mondial de l'optique :
-- Business développeur Grands Comptes : création de Business Plans, animation d'enseignes stratégiques
-- Trade Marketing Manager : pilotage de plans d'actions nationaux, budget OPEX/CAPEX 4 M€
-- Attaché Commercial BtoB : développement portefeuille clients, +1,7% de progression CA
-
-Cette expérience terrain nourrit aujourd'hui ma façon de concevoir les modèles décisionnels — je parle la langue des directions commerciales et financières avant de modéliser quoi que ce soit.
-
----
-
-## 🎯 Ce que j'apporte à une organisation
-
-- 🏗 Structuration complète d'un système décisionnel orienté métier
-- 📊 Réduction des retraitements Excel manuels
-- 🔍 Fiabilisation des règles de calcul métiers (DSO, SIG, YTD, N vs N-1)
-- ⏱ Gain de temps significatif sur le reporting financier et commercial
-- 💼 Lecture naturelle des enjeux business — pas seulement technique
-- ☁️ Préparation à l'industrialisation Cloud (Azure / Microsoft Fabric)
-
----
-
-## 🏭 Réalisations marquantes
-
-### Modernisation BI — Ervent Aquitaine (PME industrielle, secteur CVC)
-
-Mission Data Analyst BI complète sur 6 mois : structuration de l'ensemble de l'environnement data d'une PME industrielle de +50 employés.
-
-**3 rapports stratégiques Power BI déployés :**
-
-**📈 Rapport CA & Encours clients — Pilotage commercial**
-- CA mensuel et YTD sur 3 exercices fiscaux (N/N-1/N-2) — consolidation Sage 100 + Batigest via ODBC
-- Mix d'activité Fourni vs Fourni-Posé par bureau et par représentant
-- Suivi encours clients : statut réglé/échu/en cours, jours de retard, DSO par client
-  ![Dashboard CA](https://raw.githubusercontent.com/Aurelien-data/Aurelien-data/main/Screen_CA_1-edited.png)
-
-**📉 Rapport Charges Externes & SIG — Fiabilisation comptable**
-- Concordance au centime près avec le grand livre Sage 100
-- SIG dynamique multi-années fiscales (EBE, Résultat Net, Marge brute)
-- Ratios CE/CA, pilotage YTD vs année complète
-  ![Dashboard CE détail](https://raw.githubusercontent.com/Aurelien-data/Aurelien-data/main/Screen_CE_SIG_2-edited.png)
-
-**🏭 Rapport Pilotage Production — Suivi des lots**
-- Suivi quotidien des lots (Gaine, Plenum) avec taux d'avancement réel
-- Alertes visuelles sur retards, historisation par snapshots journaliers
-- Outil adopté immédiatement par les équipes terrain
-  ![Suivi_production](https://raw.githubusercontent.com/Aurelien-data/Aurelien-data/main/Suivi_Production_anonym.png)
-
-**Résultats :**
-- ✅ 15h de retraitement manuel économisées par mois
-- ✅ Pilotage financier fiabilisé — référence DAF pour les clôtures et audits
-- ✅ Adoption immédiate direction & terrain
-
----
-
-## 📊 Projets personnels
-
-### ♟️ Chess.com Analytics — Data Product
-
-Pipeline analytique industrialisé : de l'extraction des parties Chess.com (API + PGN) à la production de datasets structurés exploitables dans Power BI — conçu comme un futur Data Product évolutif vers une architecture cloud.
-
-**Architecture :** Ingestion automatisée → Transformation Python → Validation CI/CD → Exploitation Power BI
-
-- Ingestion via API REST Chess.com, parsing PGN, enrichissement ECO (classification des ouvertures)
-- KPIs : Win Rate, ELO progression, performance par cadence et couleur, ouvertures les plus performantes
-- CI/CD GitHub Actions, roadmap PostgreSQL + Streamlit multi-utilisateurs + Azure
-
-![Python](https://img.shields.io/badge/Python-green?style=flat&logo=python&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power%20BI-yellow?style=flat&logo=microsoft-power-bi&logoColor=black)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat&logo=github-actions&logoColor=white)
-
-🔗 [Voir la documentation du projet](https://best-secure-14c.notion.site/OVERVIEW-30d2fd024ec38062a2ecd1b92c79eaa5?source=copy_link)
-
-![Chesscom](https://raw.githubusercontent.com/Aurelien-data/Aurelien-data/main/Chesscom_Analytics.png)
-
----
-
-### 🚚 Pilotage Qualité de Service — Transport & Logistique
-
-Prototype de rapport COPIL sur dataset fictif (32 000 expéditions, 15 mois) — démonstration d'une approche BI complète dans le secteur transport.
-
-- Modèle en étoile : 12 tables dim + 1 table de faits FACT_expeditions
-- 4 pages : Overview COPIL (OTD, Taux Scan, Score Qualité), Colis en Erreur, Traçabilité réseau, Causes racines
-- 40+ mesures DAX : comparaisons temporelles, RANKX agences, flags dynamiques, titres contextuels
-- Documentation complète client + technique — livrable clé en main
+*« Je lis les données comme un analyst, je les interprète comme un homme de terrain. »*
 
 ![Power BI](https://img.shields.io/badge/Power%20BI-yellow?style=flat&logo=microsoft-power-bi&logoColor=black)
 ![DAX](https://img.shields.io/badge/DAX-0078D4?style=flat&logo=microsoft&logoColor=white)
+![SQL Server](https://custom-icon-badges.demolab.com/badge/SQL%20Server-CC2927?logo=mssqlserver-white&logoColor=white)
+![Python](https://img.shields.io/badge/Python-green?style=flat&logo=python&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white)
+![Microsoft Fabric](https://img.shields.io/badge/Microsoft%20Fabric-6B3FA0?style=flat&logo=microsoft&logoColor=white)
+![Dataiku](https://img.shields.io/badge/Dataiku-DSS-orange?style=flat&logo=dataiku&logoColor=white)
 
-🔗 [Voir la documentation du projet](https://best-secure-14c.notion.site/Doc-Client-Reporting-Power-BI-Pilotage-Qualit-de-Service-3272fd024ec380248d14de6bf7ed1cb6?source=copy_link)
+🌐 [Site APBI](https://aurelien-data.github.io/) · 🔗 [LinkedIn](https://www.linkedin.com/in/aurelien-prat) · 💼 [Malt](https://www.malt.fr/profile/aurelienprat) · ✉️ apbi.consultant@gmail.com
 
-![Transport](https://raw.githubusercontent.com/Aurelien-data/Aurelien-data/main/RQO_transport.png)
+</div>
 
 ---
 
-### 🌱 ESG / CSRD Analytics — Scoring & Reporting
+## 🙋‍♂️ À propos
 
-Pipeline Dataiku orienté conformité réglementaire CSRD et scoring ESG multi-critères.
+Consultant data freelance à Bordeaux, fondateur d'**APBI**. J'aide les PME/ETI à **fiabiliser leurs données, automatiser leurs reportings et mettre l'IA au travail** : tableaux de bord Power BI, flux automatisés, agents IA qui répondent en langage naturel sur vos chiffres.
 
-- Nettoyage & fiabilisation des données ESG brutes (flags qualité, détection d'anomalies)
-- Scoring Environnemental, Social et Gouvernance normalisé /100
-- Segmentation automatique K-Means (High / Medium / Low ESG)
-- Modèle prédictif ML (régression logistique) déployé en pipeline
-- Dashboard Power BI : radar E/S/G, cartes risques, double matérialité
+**Ce qui me différencie :** 20 ans de terrain commercial avant la data (10 ans en retail, 10 ans en lunetterie dont EssilorLuxottica). Avant d'ouvrir Power BI ou de coder un agent, je comprends pourquoi un KPI compte, comment un DAF lit un SIG et ce qu'un responsable commercial veut voir chaque matin.
 
-![Dataiku](https://img.shields.io/badge/Dataiku-DSS-orange?style=flat&logo=dataiku&logoColor=white)
-![Python](https://img.shields.io/badge/Python-green?style=flat&logo=python&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power%20BI-yellow?style=flat&logo=microsoft-power-bi&logoColor=black)
+## 🎯 Ce que je construis
 
-🔗 [Voir la documentation du projet](https://best-secure-14c.notion.site/Documentation-Client-2b72fd024ec3804884bdcce3c8edf04e?source=copy_link)
+| | Offre | Concrètement |
+|---|---|---|
+| 🧱 | **Socle data** | Excel et logiciels métiers centralisés dans une base fiable, un seul chiffre partagé, mise à jour automatique et documentée. Point d'entrée : **diagnostic data gratuit**. |
+| 📊 | **Power BI & pilotage** | Rapports Finance (CA, DSO, SIG), production, ESG/CSRD. Modèle en étoile, DAX, Power Query. |
+| ⚙️ | **Automatisation** | Reportings automatiques, flux entre outils, alertes sur indicateurs clés. |
+| 🤖 | **Agents & assistants IA** | Agents par métier (prospection, commercial, finance, administratif) : l'agent prépare, vous décidez. |
+
+> Une IA n'est fiable que si les données le sont : tout commence par le socle.
+
+## 🏭 Réalisations
+
+### Projet client — Ervent Aquitaine (PME industrielle, +50 salariés)
+Mission BI de 6 mois : structuration de l'environnement data et **3 rapports Power BI** déployés (Sage 100 + Batigest via ODBC).
+
+| Rapport | Ce qu'il apporte |
+|---|---|
+| 📈 **CA & Encours clients** | CA mensuel et YTD sur 3 exercices (N/N-1/N-2), mix Fourni vs Fourni-Posé, DSO et jours de retard par client |
+| 📉 **Charges externes & SIG** | Concordance au centime avec le grand livre Sage 100, SIG dynamique multi-années (EBE, résultat net, marge brute) |
+| 🏭 **Pilotage production** | Suivi quotidien des lots avec taux d'avancement réel, alertes sur retards, historisation par snapshots |
+
+✅ 15 h de retraitement manuel économisées par mois (reporting finance) · ✅ ~10 h/semaine gagnées sur le suivi de production · ✅ Référence DAF pour clôtures et audits · ✅ Adoption immédiate direction et terrain
+
+![Dashboard CA](https://raw.githubusercontent.com/Aurelien-data/Aurelien-data/main/Screen_CA_1-edited.png)
+![Dashboard CE et SIG](https://raw.githubusercontent.com/Aurelien-data/Aurelien-data/main/Screen_CE_SIG_2-edited.png)
+![Suivi production](https://raw.githubusercontent.com/Aurelien-data/Aurelien-data/main/Suivi_Production_anonym.png)
+
+### 🤖 Agents IA
+
+**♟️ Chesscom Analytics — Power BI + agent IA conversationnel** · ✅ *Opérationnel (démo sur demande)*
+Pipeline complet : ingestion API Chess.com + parsing PGN + enrichissement ECO (ouvertures) → transformation Python → validation CI/CD → rapport Power BI. Un agent Streamlit répond en français avec des chiffres (win rate, progression ELO, performance par cadence et couleur, ouvertures les plus performantes). Le duo « rapport + agent » est transposable aux données d'une entreprise.
+`Python` `Streamlit` `Power BI` `GitHub Actions` · [Documentation](https://best-secure-14c.notion.site/OVERVIEW-30d2fd024ec38062a2ecd1b92c79eaa5?source=copy_link)
+
+![Chesscom Analytics](https://raw.githubusercontent.com/Aurelien-data/Aurelien-data/main/Chesscom_Analytics.png)
+
+**🔎 Agent de recherche d'emploi** · ✅ *Opérationnel*
+Collecte les offres, les note selon mon profil, les envoie dans Notion pour validation et suit mes candidatures. L'agent prépare, je décide. Transposable à toute veille ou prospection. [Voir le fonctionnement](https://best-secure-14c.notion.site/README-agent-emploi-07a2fd024ec382988a1f8124371d5d67)
+
+**📣 Agent de prospection APBI** · ✅ *Opérationnel*
+Mon propre agent de prospection, utilisé pour développer APBI.
+
+### 📊 Démos sectorielles
+
+**🚚 Pilotage Qualité de Service — Transport & Logistique (RQO)** · ✅ *Opérationnel, démo sur demande*
+Rapport COPIL sur dataset fictif (32 000 expéditions, 15 mois) : modèle en étoile (12 dimensions + 1 table de faits), 4 pages (OTD, taux de scan, colis en erreur, traçabilité réseau, causes racines), 40+ mesures DAX, documentation client et technique. [Documentation](https://best-secure-14c.notion.site/Doc-Client-Reporting-Power-BI-Pilotage-Qualit-de-Service-3272fd024ec380248d14de6bf7ed1cb6?source=copy_link)
+
+![RQO Transport](https://raw.githubusercontent.com/Aurelien-data/Aurelien-data/main/RQO_transport.png)
+
+**🌱 ESG / CSRD Analytics — Scoring & reporting**
+Pipeline Dataiku : nettoyage des données ESG, scoring E/S/G normalisé /100, segmentation K-Means, modèle prédictif (régression logistique), dashboard Power BI (radar E/S/G, cartes de risques, double matérialité). [Documentation](https://best-secure-14c.notion.site/Documentation-Client-2b72fd024ec3804884bdcce3c8edf04e?source=copy_link)
 
 ![ESG](https://raw.githubusercontent.com/Aurelien-data/Aurelien-data/main/ESG_Double_materialite.png)
 
----
+**🍷 Analyse du marché du vin aux USA — conseil en pricing**
+Étude pour le Domaine des Croix : EDA sur 130 000 références (44 pays, 680 cépages), NLP sur les descriptifs, approche en entonnoir jusqu'à la concurrence Burgundy US, dashboard Power BI 7 pages et recommandation de prix pour un client non technique.
 
-### 🍷 Analyse marché du vin aux USA — Conseil en pricing
+### 🛠 En cours
 
-Étude de marché complète pour le Domaine des Croix souhaitant exporter sur le marché américain.
-
-- EDA sur 130 000 références (44 pays, 680 cépages) — corrélations notes/prix, NLP sur descriptifs
-- Approche en entonnoir : marché global → Pinot Noir → millésime 2016 → concurrence Burgundy US
-- Dashboard Power BI 7 pages + recommandation de prix argumentée pour client non-technique
-
-![Python](https://img.shields.io/badge/Python-green?style=flat&logo=python&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power%20BI-yellow?style=flat&logo=microsoft-power-bi&logoColor=black)
-
-![Marche_vin_usa](https://raw.githubusercontent.com/Aurelien-data/Aurelien-data/main/Analyse_marche_vin_usa.png)
-
----
+| Projet | Statut | Objectif |
+|---|---|---|
+| **Jarvis** | 🟡 En validation | Assistant IA sur mesure, cadré avec un premier prospect, pour en faire une offre reproductible |
+| **Revenue Mind** | 🛠 En cours | Transformer les appels commerciaux en indicateurs de performance de vente (agences de closing, infopreneurs) |
 
 ## 🛠 Stack technique
 
-### 📊 Visualisation & BI
-| Outil | Niveau |
-|---|---|
-| Power BI (Desktop & Service) | ████████░░ Avancé |
-| Power Query (M) | ████████░░ Avancé |
-| DAX | ██████░░░░ Intermédiaire-Avancé |
-| Dataiku DSS | ██████░░░░ Intermédiaire |
+| Domaine | Outils | Niveau |
+|---|---|---|
+| **BI** | Power BI (Desktop & Service), Power Query (M) | Avancé |
+| | DAX | Intermédiaire-avancé |
+| **Data** | SQL / SQL Server | Avancé |
+| | Python (Pandas, NumPy, Scikit-Learn), Dataiku DSS | Intermédiaire |
+| **Agents & automatisation** | Python, Streamlit, Notion, GitHub Actions (CI/CD) | Intermédiaire |
+| **Cloud** | Microsoft Fabric, Azure | En progression |
+| | Architecture Medallion (Bronze/Silver/Gold) | Théorique, en cours de mise en pratique |
 
-### 💻 Langages & Data
-| Outil | Niveau |
-|---|---|
-| SQL / SQL Server | ████████░░ Avancé |
-| Python (Pandas, NumPy, Scikit-Learn) | ██████░░░░ Intermédiaire |
-| Git & GitHub | ██████░░░░ Intermédiaire |
+## 🏅 Formation & certifications
 
-### ☁️ Cloud & Data Engineering
-| Outil | Niveau |
-|---|---|
-| Microsoft Fabric | ████░░░░░░ En progression |
-| Azure (concepts & pratique) | ████░░░░░░ En progression |
-| Architecture Medallion (Bronze/Silver/Gold) | Théorique — en cours de mise en pratique |
+- **Titre Data Analyst** — RNCP Niveau 6 (Bac+3/4), Wild Code School, Bordeaux · 2024-2025
+- **Dataiku DSS** — Core Designer
+- **CNIL / RGPD** — certification
+- **Microsoft Fabric** — auto-formation active (15 modules Microsoft Learn validés)
 
----
+## 📚 Ressources
 
-## 🏅 Certifications & Formation
-
-![Data Analyst](https://img.shields.io/badge/Data%20Analyst-RNCP%20NSF%20326-blue?style=flat)
-**Titre Data Analyst — RNCP Niveau 6 (Bac+3/4)**
-Wild Code School — Bordeaux · 2024-2025
-
-![Dataiku](https://img.shields.io/badge/Dataiku-Core%20Designer-orange?style=flat&logo=dataiku&logoColor=white)
-**Dataiku DSS — Core Designer**
-
-![CNIL](https://img.shields.io/badge/CNIL-RGPD-003189?style=flat)
-**Certification CNIL / RGPD**
-
-![Microsoft Fabric](https://img.shields.io/badge/Microsoft%20Fabric-En%20cours-6B3FA0?style=flat&logo=microsoft&logoColor=white)
-**Microsoft Fabric** — Auto-formation active (15 modules Microsoft Learn validés)
-
----
-
-## 📚 Documentation & Resources
-
-Quelques ressources produites en parallèle de mes projets :
-
-- 📘 [Cheat Sheet PySpark — Référence complète](https://best-secure-14c.notion.site/PySpark-R-f-rence-Compl-te-des-Fonctions-Syntaxes-3102fd024ec38060be61d04eb54ee7e3?source=copy_link)
+- 📘 [Cheat Sheet PySpark](https://best-secure-14c.notion.site/PySpark-R-f-rence-Compl-te-des-Fonctions-Syntaxes-3102fd024ec38060be61d04eb54ee7e3?source=copy_link)
 - 📗 [Règles d'or Power BI · Power Query · Modélisation](https://best-secure-14c.notion.site/R-gles-d-or-Power-BI-Power-Query-Mod-lisation-a4288d85fa8045e796e5df3291614a53?source=copy_link)
-- 📙 Cheat Sheet Lakehouse | Data Warehouse *(à venir)*
-- 📕 Formules DAX — Référence personnelle *(à venir)*
-- 📓 Microsoft Fabric — Résumé des modules d'apprentissage *(à venir)*
 
----
+## 📬 Parlons-en
 
-## 📬 Contact
+**30 minutes pour identifier ce qui peut être automatisé ou mieux piloté chez vous.**
 
-📍 **Bordeaux — Nouvelle-Aquitaine**
+- 🚀 **Missions freelance** via APBI : commencez par le [diagnostic data gratuit](https://aurelien-data.github.io/#socle)
+- 💼 **CDI / CDD** : Business Analyst · Data Analyst · Chargé de reporting BI
 
-🌐 **Site pro :** [aurelien-data.github.io/Page_Pro](https://aurelien-data.github.io/Page_Pro)
-
-🔗 **LinkedIn :** [linkedin.com/in/aurelien-prat](https://www.linkedin.com/in/aurelien-prat)
-
-✉️ **Email :** [apbi.consultant@gmail.com](mailto:apbi.consultant@gmail.com)
-
----
-
-**Ouvert aux opportunités :**
-- 💼 CDI / CDD — Business Analyst · Data Analyst · Chargé de reporting BI
-- 🚀 Missions freelance via APBI Consulting
-
-> *Disponible pour un échange — n'hésitez pas à me contacter.*
+✉️ apbi.consultant@gmail.com · 🔗 [LinkedIn](https://www.linkedin.com/in/aurelien-prat) · 🌐 [aurelien-data.github.io](https://aurelien-data.github.io/) · 📍 Bordeaux
