@@ -83,6 +83,9 @@ Pipeline Dataiku : nettoyage des données ESG, scoring E/S/G normalisé /100, se
 **🍷 Analyse du marché du vin aux USA — conseil en pricing**
 Étude pour le Domaine des Croix : EDA sur 130 000 références (44 pays, 680 cépages), NLP sur les descriptifs, approche en entonnoir jusqu'à la concurrence Burgundy US, dashboard Power BI 7 pages et recommandation de prix pour un client non technique.
 
+![VIN](https://raw.githubusercontent.com/Aurelien-data/Aurelien-data/main/Analyse_marche_vin_usa.png)
+
+
 ### 🛠 En cours
 
 | Projet | Statut | Objectif |
