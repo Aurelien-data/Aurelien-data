@@ -52,7 +52,6 @@ Mission BI de 6 mois : structuration de l'environnement data et **3 rapports Pow
 
 ![Dashboard CA](https://raw.githubusercontent.com/Aurelien-data/Aurelien-data/main/Screen_CA_1-edited.png)
 ![Dashboard CE et SIG](https://raw.githubusercontent.com/Aurelien-data/Aurelien-data/main/Screen_CE_SIG_2-edited.png)
-![Suivi production](https://raw.githubusercontent.com/Aurelien-data/Aurelien-data/main/Suivi_Production_anonym.png)
 
 ### 🤖 Agents IA
 
