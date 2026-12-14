@@ -64,7 +64,8 @@ Mission BI de 6 mois : structuration de l'environnement data et **3 rapports Pow
 Pipeline complet : ingestion API Chess.com + parsing PGN + enrichissement ECO (ouvertures) → transformation Python → validation CI/CD → rapport Power BI. \
 Un agent Streamlit répond en français avec des chiffres (win rate, progression ELO, performance par cadence et couleur, ouvertures les plus performantes). \
 Le duo « rapport + agent » est transposable aux données d'une entreprise.
-`Python` `Streamlit` `Power BI` `GitHub Actions` · [Documentation](https://best-secure-14c.notion.site/OVERVIEW-30d2fd024ec38062a2ecd1b92c79eaa5?source=copy_link)
+`Python` `Streamlit` `Power BI` `GitHub Actions` · \
+[Documentation](https://best-secure-14c.notion.site/OVERVIEW-30d2fd024ec38062a2ecd1b92c79eaa5?source=copy_link)
 
 ![Chesscom Analytics](https://raw.githubusercontent.com/Aurelien-data/Aurelien-data/main/Chesscom_Analytics.png)
 
@@ -74,17 +75,20 @@ L'agent prépare, je décide. Transposable à toute veille ou prospection. \
 [Voir le fonctionnement](https://best-secure-14c.notion.site/README-agent-emploi-07a2fd024ec382988a1f8124371d5d67)
 
 **📣 Agent de prospection APBI** · ✅ *Opérationnel*
-Mon propre agent de prospection, utilisé pour développer APBI. [Voir le fonctionnement](https://best-secure-14c.notion.site/README-NON-TECHNIQUE-98f2fd024ec382d6a8be0132683508e8?source=copy_link)
+Mon propre agent de prospection, utilisé pour développer APBI. \
+[Voir le fonctionnement](https://best-secure-14c.notion.site/README-NON-TECHNIQUE-98f2fd024ec382d6a8be0132683508e8?source=copy_link)
 
 ### Démos sectorielles
 
 **🚚 Pilotage Qualité de Service | Transport & Logistique (RQO)** · ✅ *Opérationnel, démo sur demande*
-Rapport COPIL sur dataset fictif (32 000 expéditions, 15 mois) : modèle en étoile (12 dimensions + 1 table de faits), 4 pages (OTD, taux de scan, colis en erreur, traçabilité réseau, causes racines), 40+ mesures DAX, documentation client et technique. [Documentation](https://best-secure-14c.notion.site/Doc-Client-Reporting-Power-BI-Pilotage-Qualit-de-Service-3272fd024ec380248d14de6bf7ed1cb6?source=copy_link)
+Rapport COPIL sur dataset fictif (32 000 expéditions, 15 mois) : modèle en étoile (12 dimensions + 1 table de faits), 4 pages (OTD, taux de scan, colis en erreur, traçabilité réseau, causes racines), 40+ mesures DAX, documentation client et technique. \
+[Documentation](https://best-secure-14c.notion.site/Doc-Client-Reporting-Power-BI-Pilotage-Qualit-de-Service-3272fd024ec380248d14de6bf7ed1cb6?source=copy_link)
 
 ![RQO Transport](https://raw.githubusercontent.com/Aurelien-data/Aurelien-data/main/RQO_transport.png)
 
 **🌱 ESG / CSRD Analytics | Scoring & reporting**
-Pipeline Dataiku : nettoyage des données ESG, scoring E/S/G normalisé /100, segmentation K-Means, modèle prédictif (régression logistique), dashboard Power BI (radar E/S/G, cartes de risques, double matérialité). [Documentation](https://best-secure-14c.notion.site/Documentation-Client-2b72fd024ec3804884bdcce3c8edf04e?source=copy_link)
+Pipeline Dataiku : nettoyage des données ESG, scoring E/S/G normalisé /100, segmentation K-Means, modèle prédictif (régression logistique), dashboard Power BI (radar E/S/G, cartes de risques, double matérialité). \
+[Documentation](https://best-secure-14c.notion.site/Documentation-Client-2b72fd024ec3804884bdcce3c8edf04e?source=copy_link)
 
 ![ESG](https://raw.githubusercontent.com/Aurelien-data/Aurelien-data/main/ESG_Double_materialite.png)
 
