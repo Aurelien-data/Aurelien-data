@@ -22,9 +22,11 @@
 
 ## 🙋‍♂️ À propos
 
-Consultant data freelance à Bordeaux, fondateur d'**APBI**. J'aide les PME/ETI à **fiabiliser leurs données, automatiser leurs reportings et mettre l'IA au travail** : tableaux de bord Power BI, flux automatisés, agents IA qui répondent en langage naturel sur vos chiffres.
+Consultant data freelance à Bordeaux, fondateur d'**APBI**. \
+J'aide les PME/ETI à **fiabiliser leurs données, automatiser leurs reportings et mettre l'IA au travail** : tableaux de bord Power BI, flux automatisés, agents IA qui répondent en langage naturel sur vos chiffres.
 
-**Ce qui me différencie :** 20 ans de terrain commercial avant la data (10 ans en retail, 10 ans en lunetterie chez EssilorLuxottica). Avant d'ouvrir Power BI ou de coder un agent, je comprends pourquoi un KPI compte, comment un DAF lit un SIG et ce qu'un responsable commercial veut voir chaque matin.
+**Ce qui me différencie :** 20 ans de terrain commercial avant la data (10 ans en retail, 10 ans en lunetterie chez EssilorLuxottica). \
+Avant d'ouvrir Power BI ou de coder un agent, je comprends pourquoi un KPI compte, comment un DAF lit un SIG et ce qu'un responsable commercial veut voir chaque matin.
 
 ## Ce que je construis
 
@@ -48,7 +50,7 @@ Mission BI de 6 mois : structuration de l'environnement data et **3 rapports Pow
 | 📉 **Charges externes & SIG** | Concordance au centime avec le grand livre Sage 100, SIG dynamique multi-années (EBE, résultat net, marge brute) |
 | 🏭 **Pilotage production** | Suivi quotidien des lots avec taux d'avancement réel, alertes sur retards, historisation par snapshots |
 
-✅ 15 h de retraitement manuel économisées par mois (reporting finance) · ✅ ~10 h/semaine gagnées sur le suivi de production · ✅ Référence DAF pour clôtures et audits · ✅ Adoption immédiate direction et terrain
+✅ 15 h de retraitement manuel économisées par mois (reporting finance) · \✅ ~10 h/semaine gagnées sur le suivi de production · \✅ Référence DAF pour clôtures et audits · \✅ Adoption immédiate direction et terrain
 
 ![Dashboard CA](https://raw.githubusercontent.com/Aurelien-data/Aurelien-data/main/Screen_CA_1-edited.png)
 ![Dashboard CE et SIG](https://raw.githubusercontent.com/Aurelien-data/Aurelien-data/main/Screen_CE_SIG_2-edited.png)
