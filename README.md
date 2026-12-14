@@ -1,3 +1,13 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Aurelien-data/Aurelien-data/main/logo-apbi.png" alt="APBI : de vos données à vos décisions" width="320">
+</p>
+
+<p align="center">
+  <a href="https://aurelien-data.github.io">Site</a> ·
+  <a href="https://www.linkedin.com/in/aurelien-prat">LinkedIn</a> ·
+  <a href="https://www.malt.fr/profile/aurelienprat">Malt</a>
+</p>
+
 <div align="center">
 
 # Aurélien Prat | APBI
