@@ -50,9 +50,9 @@ Mission BI de 6 mois : structuration de l'environnement data et **3 rapports Pow
 | 📉 **Charges externes & SIG** | Concordance au centime avec le grand livre Sage 100, SIG dynamique multi-années (EBE, résultat net, marge brute) |
 | 🏭 **Pilotage production** | Suivi quotidien des lots avec taux d'avancement réel, alertes sur retards, historisation par snapshots |
 
-✅ 15 h de retraitement manuel économisées par mois (reporting finance) · \
-✅ ~10 h/semaine gagnées sur le suivi de production · \
-✅ Référence DAF pour clôtures et audits · \
+✅ 15 h de retraitement manuel économisées par mois (reporting finance) \
+✅ 10 h/semaine gagnées sur le suivi de production \
+✅ Référence DAF pour clôtures et audits \
 ✅ Adoption immédiate direction et terrain
 
 ![Dashboard CA](https://raw.githubusercontent.com/Aurelien-data/Aurelien-data/main/Screen_CA_1-edited.png)
@@ -61,13 +61,17 @@ Mission BI de 6 mois : structuration de l'environnement data et **3 rapports Pow
 ### Agents IA
 
 **♟️ Chesscom Analytics | Power BI + agent IA conversationnel** · ✅ *Opérationnel (démo sur demande)* \
-Pipeline complet : ingestion API Chess.com + parsing PGN + enrichissement ECO (ouvertures) → transformation Python → validation CI/CD → rapport Power BI. Un agent Streamlit répond en français avec des chiffres (win rate, progression ELO, performance par cadence et couleur, ouvertures les plus performantes). Le duo « rapport + agent » est transposable aux données d'une entreprise.
+Pipeline complet : ingestion API Chess.com + parsing PGN + enrichissement ECO (ouvertures) → transformation Python → validation CI/CD → rapport Power BI. \
+Un agent Streamlit répond en français avec des chiffres (win rate, progression ELO, performance par cadence et couleur, ouvertures les plus performantes). \
+Le duo « rapport + agent » est transposable aux données d'une entreprise.
 `Python` `Streamlit` `Power BI` `GitHub Actions` · [Documentation](https://best-secure-14c.notion.site/OVERVIEW-30d2fd024ec38062a2ecd1b92c79eaa5?source=copy_link)
 
 ![Chesscom Analytics](https://raw.githubusercontent.com/Aurelien-data/Aurelien-data/main/Chesscom_Analytics.png)
 
 **🔎 Agent de recherche d'emploi** · ✅ *Opérationnel*
-Collecte les offres, les note selon mon profil, les envoie dans Notion pour validation et suit mes candidatures. L'agent prépare, je décide. Transposable à toute veille ou prospection. [Voir le fonctionnement](https://best-secure-14c.notion.site/README-agent-emploi-07a2fd024ec382988a1f8124371d5d67)
+Collecte les offres, les note selon mon profil, les envoie dans Notion pour validation et suit mes candidatures. \
+L'agent prépare, je décide. Transposable à toute veille ou prospection. \
+[Voir le fonctionnement](https://best-secure-14c.notion.site/README-agent-emploi-07a2fd024ec382988a1f8124371d5d67)
 
 **📣 Agent de prospection APBI** · ✅ *Opérationnel*
 Mon propre agent de prospection, utilisé pour développer APBI. [Voir le fonctionnement](https://best-secure-14c.notion.site/README-NON-TECHNIQUE-98f2fd024ec382d6a8be0132683508e8?source=copy_link)
