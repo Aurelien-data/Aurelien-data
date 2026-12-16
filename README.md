@@ -8,9 +8,7 @@
 
 *« Je lis les données comme un analyste, je les interprète comme un homme de terrain. »*
 
-[Site](https://aurelien-data.github.io) · [LinkedIn](https://www.linkedin.com/in/aurelien-prat) · [Malt](https://www.malt.fr/profile/aurelienprat)
-
-</div>
+<br>
 
 ![Power BI](https://img.shields.io/badge/Power%20BI-yellow?style=flat&logo=microsoft-power-bi&logoColor=black)
 ![DAX](https://img.shields.io/badge/DAX-0078D4?style=flat&logo=microsoft&logoColor=white)
@@ -19,6 +17,8 @@
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white)
 ![Microsoft Fabric](https://img.shields.io/badge/Microsoft%20Fabric-6B3FA0?style=flat&logo=microsoft&logoColor=white)
 ![Dataiku](https://img.shields.io/badge/Dataiku-DSS-orange?style=flat&logo=dataiku&logoColor=white)
+
+<br>
 
 🌐 [Site APBI](https://aurelien-data.github.io/) · 🔗 [LinkedIn](https://www.linkedin.com/in/aurelien-prat) · 💼 [Malt](https://www.malt.fr/profile/aurelienprat) · ✉️ apbi.consultant@gmail.com
 
@@ -64,25 +64,35 @@ Mission BI de 6 mois : structuration de l'environnement data et **3 rapports Pow
 ![Dashboard CA](https://raw.githubusercontent.com/Aurelien-data/Aurelien-data/main/Screen_CA_1-edited.png)
 ![Dashboard CE et SIG](https://raw.githubusercontent.com/Aurelien-data/Aurelien-data/main/Screen_CE_SIG_2-edited.png)
 
-### Agents IA
+### Agents & assistants IA
 
-**♟️ Chesscom Analytics | Power BI + agent IA conversationnel** · ✅ *Opérationnel (démo sur demande)* \
+**♟️ Chesscom Analytics | Power BI + assistant IA conversationnel** · ✅ *Opérationnel (démo sur demande)* \
 Pipeline complet : ingestion API Chess.com + parsing PGN + enrichissement ECO (ouvertures) → transformation Python → validation CI/CD → rapport Power BI. \
-Un agent Streamlit répond en français avec des chiffres (win rate, progression ELO, performance par cadence et couleur, ouvertures les plus performantes). \
-Le duo « rapport + agent » est transposable aux données d'une entreprise.
+Un assistant Streamlit répond en français avec des chiffres (win rate, progression ELO, performance par cadence et couleur, ouvertures les plus performantes). \
+Le duo « rapport + assistant » est transposable aux données d'une entreprise.
 `Python` `Streamlit` `Power BI` `GitHub Actions` · \
 [Documentation](https://best-secure-14c.notion.site/OVERVIEW-30d2fd024ec38062a2ecd1b92c79eaa5?source=copy_link)
 
 ![Chesscom Analytics](https://raw.githubusercontent.com/Aurelien-data/Aurelien-data/main/Chesscom_Analytics.png)
 
-**🔎 Agent de recherche d'emploi** · ✅ *Opérationnel*
+**🔎 Agent emploi APBI** · ✅ *Opérationnel · code privé*
 Collecte les offres, les note selon mon profil, les envoie dans Notion pour validation et suit mes candidatures. \
 L'agent prépare, je décide. Transposable à toute veille ou prospection. \
 [Voir le fonctionnement](https://best-secure-14c.notion.site/README-agent-emploi-07a2fd024ec382988a1f8124371d5d67)
 
-**📣 Agent de prospection APBI** · ✅ *Opérationnel*
+**📣 Agent de prospection APBI** · ✅ *Opérationnel · code privé*
 Mon propre agent de prospection, utilisé pour développer APBI. \
 [Voir le fonctionnement](https://best-secure-14c.notion.site/README-NON-TECHNIQUE-98f2fd024ec382d6a8be0132683508e8?source=copy_link)
+
+### Applications data
+
+**🧭 Crypto Compass | Comparateur de cryptos pédagogique** · 🧪 *MVP fonctionnel, en phase de test* \
+Dashboard Streamlit en français pour comparer une quarantaine de cryptos et lire les indicateurs sans devenir expert : performance face à BTC à 30/90/180 jours, fiche détaillée (moyennes mobiles, RSI, MACD, Bollinger), « lecture du jour » en langage simple, fiches pédagogiques sourcées. Données publiques, sans clé API, mode démo explicite si les sources ne répondent pas. Aucun conseil en investissement. \
+~4 000 lignes de Python, 170 tests automatisés. Code privé, dépôt de présentation.
+`Python` `Streamlit` `Plotly` `pandas` `SQLite` `pytest` · \
+[Présentation du projet](https://github.com/Aurelien-data/crypto-compass)
+
+![Crypto Compass](https://raw.githubusercontent.com/Aurelien-data/crypto-compass/main/docs/images/vue-marche.png)
 
 ### Démos sectorielles
 
@@ -102,7 +112,6 @@ Pipeline Dataiku : nettoyage des données ESG, scoring E/S/G normalisé /100, se
 Étude pour le Domaine des Croix : EDA sur 130 000 références (44 pays, 680 cépages), NLP sur les descriptifs, approche en entonnoir jusqu'à la concurrence Burgundy US, dashboard Power BI 7 pages et recommandation de prix pour un client non technique.
 
 ![VIN](https://raw.githubusercontent.com/Aurelien-data/Aurelien-data/main/Analyse_marche_vin_usa.png)
-
 
 ### En cours
 
@@ -142,4 +151,8 @@ Pipeline Dataiku : nettoyage des données ESG, scoring E/S/G normalisé /100, se
 - 🚀 **Missions freelance** via APBI : commencez par le [diagnostic data gratuit](https://aurelien-data.github.io/#socle)
 - 💼 **CDI / CDD** : Business Analyst · Data Analyst · Chargé de reporting BI
 
+<div align="center">
+
 ✉️ apbi.consultant@gmail.com · 🔗 [LinkedIn](https://www.linkedin.com/in/aurelien-prat) · 🌐 [aurelien-data.github.io](https://aurelien-data.github.io/) · 📍 Bordeaux
+
+</div>
