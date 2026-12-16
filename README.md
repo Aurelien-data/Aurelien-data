@@ -80,13 +80,13 @@ Collecte les offres, les note selon mon profil, les envoie dans Notion pour vali
 L'agent prépare, je décide. Transposable à toute veille ou prospection. \
 [Voir le fonctionnement](https://best-secure-14c.notion.site/README-agent-emploi-07a2fd024ec382988a1f8124371d5d67)
 
-![Agent emploi APBI](https://raw.githubusercontent.com/Aurelien-data/Aurelien-data/main/xxx.png)
+![Agent emploi APBI](https://raw.githubusercontent.com/Aurelien-data/Aurelien-data/main/agent-emploi.png)
 
 **📣 Agent de prospection APBI** · ✅ *Opérationnel · code privé*
 Mon propre agent de prospection, utilisé pour développer APBI. \
 [Voir le fonctionnement](https://best-secure-14c.notion.site/README-NON-TECHNIQUE-98f2fd024ec382d6a8be0132683508e8?source=copy_link)
 
-![Agent de prospection APBI](https://raw.githubusercontent.com/Aurelien-data/Aurelien-data/main/xxx.png)
+![Agent de prospection APBI](https://raw.githubusercontent.com/Aurelien-data/Aurelien-data/main/agent-prospection.png)
 
 ### Applications data
 
