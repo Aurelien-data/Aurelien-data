@@ -71,7 +71,7 @@ Pipeline complet : ingestion API Chess.com + parsing PGN + enrichissement ECO (o
 Un assistant Streamlit répond en français avec des chiffres (win rate, progression ELO, performance par cadence et couleur, ouvertures les plus performantes). \
 Le duo « rapport + assistant » est transposable aux données d'une entreprise. \
 `Python` `Streamlit` `Power BI` `GitHub Actions` · \
-[Documentation](https://best-secure-14c.notion.site/OVERVIEW-30d2fd024ec38062a2ecd1b92c79eaa5?source=copy_link)
+[Documentation](https://best-secure-14c.notion.site/OVERVIEW-3b42fd024ec38096a0b8d3ca64d5966c?source=copy_link)
 
 ![Chesscom Analytics](https://raw.githubusercontent.com/Aurelien-data/Aurelien-data/main/Chesscom_Analytics.png)
 
