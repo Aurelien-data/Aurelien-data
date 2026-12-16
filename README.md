@@ -69,7 +69,7 @@ Mission BI de 6 mois : structuration de l'environnement data et **3 rapports Pow
 **♟️ Chesscom Analytics | Power BI + assistant IA conversationnel** · ✅ *Opérationnel (démo sur demande)* \
 Pipeline complet : ingestion API Chess.com + parsing PGN + enrichissement ECO (ouvertures) → transformation Python → validation CI/CD → rapport Power BI. \
 Un assistant Streamlit répond en français avec des chiffres (win rate, progression ELO, performance par cadence et couleur, ouvertures les plus performantes). \
-Le duo « rapport + assistant » est transposable aux données d'une entreprise.
+Le duo « rapport + assistant » est transposable aux données d'une entreprise. \
 `Python` `Streamlit` `Power BI` `GitHub Actions` · \
 [Documentation](https://best-secure-14c.notion.site/OVERVIEW-30d2fd024ec38062a2ecd1b92c79eaa5?source=copy_link)
 
