@@ -106,13 +106,13 @@ Rapport COPIL sur dataset fictif (32 000 expéditions, 15 mois) : modèle en ét
 
 ![RQO Transport](https://raw.githubusercontent.com/Aurelien-data/Aurelien-data/main/RQO_transport.png)
 
-**🌱 ESG / CSRD Analytics | Scoring & reporting**
+**🌱 ESG / CSRD Analytics | Scoring & reporting** \
 Pipeline Dataiku : nettoyage des données ESG, scoring E/S/G normalisé /100, segmentation K-Means, modèle prédictif (régression logistique), dashboard Power BI (radar E/S/G, cartes de risques, double matérialité). \
 [Documentation](https://best-secure-14c.notion.site/Documentation-Client-2b72fd024ec3804884bdcce3c8edf04e?source=copy_link)
 
 ![ESG](https://raw.githubusercontent.com/Aurelien-data/Aurelien-data/main/ESG_Double_materialite.png)
 
-**🍷 Analyse du marché du vin aux USA | conseil en pricing**
+**🍷 Analyse du marché du vin aux USA | conseil en pricing** \
 Étude pour le Domaine des Croix : EDA sur 130 000 références (44 pays, 680 cépages), NLP sur les descriptifs, approche en entonnoir jusqu'à la concurrence Burgundy US, dashboard Power BI 7 pages et recommandation de prix pour un client non technique.
 
 ![VIN](https://raw.githubusercontent.com/Aurelien-data/Aurelien-data/main/Analyse_marche_vin_usa.png)
