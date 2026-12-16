@@ -75,14 +75,14 @@ Le duo « rapport + assistant » est transposable aux données d'une entreprise.
 
 ![Chesscom Analytics](https://raw.githubusercontent.com/Aurelien-data/Aurelien-data/main/Chesscom_Analytics.png)
 
-**🔎 Agent emploi APBI** · ✅ *Opérationnel · code privé*
+**🔎 Agent emploi APBI** · ✅ *Opérationnel · code privé* \
 Collecte les offres, les note selon mon profil, les envoie dans Notion pour validation et suit mes candidatures. \
 L'agent prépare, je décide. Transposable à toute veille ou prospection. \
 [Voir le fonctionnement](https://best-secure-14c.notion.site/README-agent-emploi-07a2fd024ec382988a1f8124371d5d67)
 
 ![Agent emploi APBI](https://raw.githubusercontent.com/Aurelien-data/Aurelien-data/main/agent-emploi.png)
 
-**📣 Agent de prospection APBI** · ✅ *Opérationnel · code privé*
+**📣 Agent de prospection APBI** · ✅ *Opérationnel · code privé* \
 Mon propre agent de prospection, utilisé pour développer APBI. \
 [Voir le fonctionnement](https://best-secure-14c.notion.site/README-NON-TECHNIQUE-98f2fd024ec382d6a8be0132683508e8?source=copy_link)
 
@@ -100,7 +100,7 @@ Dashboard Streamlit en français pour comparer une quarantaine de cryptos et lir
 
 ### Démos sectorielles
 
-**🚚 Pilotage Qualité de Service | Transport & Logistique (RQO)** · ✅ *Opérationnel, démo sur demande*
+**🚚 Pilotage Qualité de Service | Transport & Logistique (RQO)** · ✅ *Opérationnel, démo sur demande* \
 Rapport COPIL sur dataset fictif (32 000 expéditions, 15 mois) : modèle en étoile (12 dimensions + 1 table de faits), 4 pages (OTD, taux de scan, colis en erreur, traçabilité réseau, causes racines), 40+ mesures DAX, documentation client et technique. \
 [Documentation](https://best-secure-14c.notion.site/Doc-Client-Reporting-Power-BI-Pilotage-Qualit-de-Service-3272fd024ec380248d14de6bf7ed1cb6?source=copy_link)
 
