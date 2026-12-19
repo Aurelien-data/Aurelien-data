@@ -96,7 +96,7 @@ Dashboard Streamlit en français pour comparer une quarantaine de cryptos et lir
 `Python` `Streamlit` `Plotly` `pandas` `SQLite` `pytest` · \
 [Présentation du projet](https://github.com/Aurelien-data/crypto-compass)
 
-![Crypto Compass](https://raw.githubusercontent.com/Aurelien-data/Aurelien-data/main/Crypto_Compass_teaser.gif)
+![Crypto Compass](https://raw.githubusercontent.com/Aurelien-data/Aurelien-data/main/crypto_compass_teaser-v6.mp4)
 
 ### Démos sectorielles
 
