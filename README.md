@@ -73,7 +73,7 @@ Le duo « rapport + assistant » est transposable aux données d'une entreprise.
 `Python` `Streamlit` `Power BI` `GitHub Actions` · \
 [Documentation](https://best-secure-14c.notion.site/OVERVIEW-3b42fd024ec38096a0b8d3ca64d5966c?source=copy_link)
 
-![Chesscom Analytics](https://raw.githubusercontent.com/Aurelien-data/Aurelien-data/main/chess-analytics-teaser-v3.mp4)
+![Chesscom Analytics](https://raw.githubusercontent.com/Aurelien-data/Aurelien-data/main/chess-analytics-teaser.mp4)
 
 **🔎 Agent emploi APBI** · ✅ *Opérationnel · code privé* \
 Collecte les offres, les note selon mon profil, les envoie dans Notion pour validation et suit mes candidatures. \
